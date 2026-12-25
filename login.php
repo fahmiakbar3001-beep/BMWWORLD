@@ -93,7 +93,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
               </div>
 
               <div class="text-center">
-                <a href="index - Tugas.php" class="text-decoration-none small text-info">
+                <a href="index.php" class="text-decoration-none small text-info">
                   <i class="bi bi-arrow-left me-1"></i> Kembali ke Beranda
                 </a>
               </div>

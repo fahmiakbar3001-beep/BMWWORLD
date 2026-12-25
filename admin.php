@@ -23,7 +23,7 @@ if (!isset($_SESSION['username'])) {
 
   <nav class="navbar navbar-expand-sm navbar-dark bg-dark border-bottom border-primary border-2 sticky-top shadow-sm">
     <div class="container">
-      <a class="navbar-brand fw-bold text-uppercase" target="_blank" href="index - Tugas.php"><i class="bi bi-speedometer2 me-2 text-primary"></i>BMW World</a>
+      <a class="navbar-brand fw-bold text-uppercase" target="_blank" href="index.php"><i class="bi bi-speedometer2 me-2 text-primary"></i>BMW World</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
