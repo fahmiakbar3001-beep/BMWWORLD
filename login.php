@@ -57,7 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <div class="card-body p-4 p-sm-5">
             <div class="text-center mb-4">
               <i class="bi bi-person-circle display-4 text-primary"></i>
-              <h4 class="fw-bold text-uppercase mt-2 mb-0">BMW World</h4>
+              <h4 class="fw-bold text-uppercase mt-2 mb-0">Welcome to BMW World</h4>
               <small class="text-light opacity-75">Silakan masuk ke akun Anda</small>
               <hr class="border-secondary mt-3" />
             </div>
